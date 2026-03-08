@@ -1,0 +1,1095 @@
+_backup_restore_point/FutebolPage.tsx(396,10): error TS6133: 'proximosJogos' is declared but its value is never read.
+_backup_restore_point/FutebolPage.tsx(397,10): error TS6133: 'resultados' is declared but its value is never read.
+_backup_restore_point/FutebolPage.tsx(399,10): error TS6133: 'apiLoading' is declared but its value is never read.
+_backup_restore_point/HeroBanner.tsx(29,7): error TS6133: 'tvSafeGlass' is declared but its value is never read.
+_backup_restore_point/HeroBanner.tsx(613,96): error TS2722: Cannot invoke an object which is possibly 'undefined'.
+_backup_restore_point/HeroBanner.tsx(614,144): error TS2722: Cannot invoke an object which is possibly 'undefined'.
+_backup_restore_point/HeroBanner.tsx(626,61): error TS2722: Cannot invoke an object which is possibly 'undefined'.
+_backup_restore_point/HeroBanner.tsx(627,109): error TS2722: Cannot invoke an object which is possibly 'undefined'.
+_backup_restore_point/Home.tsx(131,10): error TS6133: 'backdropUrl' is declared but its value is never read.
+_backup_restore_point/Home.tsx(134,9): error TS6133: 'bgRef' is declared but its value is never read.
+_backup_restore_point/MovieRow.tsx(2,1): error TS6133: 'ChevronRight' is declared but its value is never read.
+_backup_restore_point/MovieRow.tsx(29,3): error TS6133: 'showProgress' is declared but its value is never read.
+como/redvscode-main/App.tsx(20,33): error TS2322: Type 'Promise<typeof import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/pages/Player")>' is not assignable to type 'Promise<{ default: ComponentType<any>; }>'.
+  Property 'default' is missing in type 'typeof import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/pages/Player")' but required in type '{ default: ComponentType<any>; }'.
+como/redvscode-main/App.tsx(57,1): error TS6192: All imports in import declaration are unused.
+como/redvscode-main/App.tsx(61,1): error TS6133: 'fetchTMDBCatalog' is declared but its value is never read.
+como/redvscode-main/App.tsx(62,45): error TS6133: 'clearStreamCache' is declared but its value is never read.
+como/redvscode-main/App.tsx(64,63): error TS6133: 'useLocation' is declared but its value is never read.
+como/redvscode-main/App.tsx(98,10): error TS6133: 'previousPage' is declared but its value is never read.
+como/redvscode-main/App.tsx(104,9): error TS6133: 'navigateRouter' is declared but its value is never read.
+como/redvscode-main/App.tsx(182,13): error TS6133: 'usedCache' is declared but its value is never read.
+como/redvscode-main/components/HamburgerMenu.tsx(1,38): error TS6133: 'useCallback' is declared but its value is never read.
+como/redvscode-main/components/HamburgerMenu.tsx(10,5): error TS6133: 'User' is declared but its value is never read.
+como/redvscode-main/components/HamburgerMenu.tsx(17,42): error TS6133: 'playNavigateSound' is declared but its value is never read.
+como/redvscode-main/components/HeroBanner.tsx(1,38): error TS6133: 'useCallback' is declared but its value is never read.
+como/redvscode-main/components/HeroBanner.tsx(6,10): error TS6133: 'getLogo' is declared but its value is never read.
+como/redvscode-main/components/HeroBanner.tsx(48,56): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(initialValue: Map<string, string | null>): MutableRefObject<Map<string, string | null>>', gave the following error.
+    Argument of type '() => Map<any, any>' is not assignable to parameter of type 'Map<string, string | null>'.
+  Overload 2 of 3, '(initialValue: Map<string, string | null> | null): RefObject<Map<string, string | null>>', gave the following error.
+    Argument of type '() => Map<any, any>' is not assignable to parameter of type 'Map<string, string | null>'.
+como/redvscode-main/components/HeroBanner.tsx(56,59): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(initialValue: Map<string, string | null>): MutableRefObject<Map<string, string | null>>', gave the following error.
+    Argument of type '() => Map<any, any>' is not assignable to parameter of type 'Map<string, string | null>'.
+  Overload 2 of 3, '(initialValue: Map<string, string | null> | null): RefObject<Map<string, string | null>>', gave the following error.
+    Argument of type '() => Map<any, any>' is not assignable to parameter of type 'Map<string, string | null>'.
+como/redvscode-main/components/HeroBanner.tsx(230,9): error TS6133: 'stars' is declared but its value is never read.
+como/redvscode-main/components/LazyImage.tsx(1,46): error TS6133: 'useCallback' is declared but its value is never read.
+como/redvscode-main/components/LazyImage.tsx(38,16): error TS6133: 'checkWebPSupport' is declared but its value is never read.
+como/redvscode-main/components/LazyImage.tsx(70,10): error TS6133: 'getWebPUrl' is declared but its value is never read.
+como/redvscode-main/components/LazyImage.tsx(70,21): error TS6133: 'src' is declared but its value is never read.
+como/redvscode-main/components/MediaCard.tsx(4,31): error TS6133: 'getImageUrl' is declared but its value is never read.
+como/redvscode-main/components/MediaCard.tsx(27,83): error TS6133: 'size' is declared but its value is never read.
+como/redvscode-main/components/TrailerBanner.tsx(28,51): error TS2345: Argument of type 'number | undefined' is not assignable to parameter of type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+como/redvscode-main/components/VideoCard.tsx(3,35): error TS6133: 'Clock' is declared but its value is never read.
+como/redvscode-main/components/VideoCard.tsx(4,44): error TS6133: 'PLACEHOLDER_POSTER' is declared but its value is never read.
+como/redvscode-main/components/VideoCard.tsx(119,10): error TS6133: 'imageLoaded' is declared but its value is never read.
+como/redvscode-main/components/VideoPlayer/P2PPlayer.tsx(3,16): error TS6133: 'WifiOff' is declared but its value is never read.
+como/redvscode-main/components/VideoPlayer/P2PPlayer.tsx(32,3): error TS6133: 'streamUrl' is declared but its value is never read.
+como/redvscode-main/components/VideoPlayer/P2PPlayer.tsx(34,3): error TS6133: 'compact' is declared but its value is never read.
+como/redvscode-main/components/VideoPlayer/SubtitleManager.tsx(1,59): error TS6133: 'useMemo' is declared but its value is never read.
+como/redvscode-main/components/VirtualGrid.tsx(1,35): error TS6133: 'useCallback' is declared but its value is never read.
+como/redvscode-main/components/VirtualGrid.tsx(4,16): error TS6133: 'Search' is declared but its value is never read.
+como/redvscode-main/components/VirtualGrid.tsx(93,3): error TS6133: 'showProgress' is declared but its value is never read.
+como/redvscode-main/components/VirtualGrid.tsx(95,3): error TS6133: 'pageSize' is declared but its value is never read.
+como/redvscode-main/components/VirtualGrid.tsx(108,9): error TS6133: 'scrollContainerRef' is declared but its value is never read.
+como/redvscode-main/components/VirtualGrid.tsx(140,9): error TS6133: 'totalHeight' is declared but its value is never read.
+como/redvscode-main/contexts/CatalogContext.tsx(110,11): error TS6133: 'usedCache' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(2,61): error TS6133: 'playErrorSound' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(153,5): error TS6133: 'onUp' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(154,5): error TS6133: 'onDown' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(155,5): error TS6133: 'onLeft' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(156,5): error TS6133: 'onRight' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(157,5): error TS6133: 'onEnter' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(158,5): error TS6133: 'onBack' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(159,5): error TS6133: 'onPlayPause' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(160,5): error TS6133: 'onStop' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(161,5): error TS6133: 'onFastForward' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(162,5): error TS6133: 'onRewind' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(163,5): error TS6133: 'onVolumeUp' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(164,5): error TS6133: 'onVolumeDown' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(165,5): error TS6133: 'onMute' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(166,5): error TS6133: 'onContextMenu' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(167,5): error TS6133: 'onHome' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(168,5): error TS6133: 'onInfo' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(169,5): error TS6133: 'customShortcuts' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(170,5): error TS6133: 'enableCircular' is declared but its value is never read.
+como/redvscode-main/hooks/useRemoteControl.tsx(171,5): error TS6133: 'enableSound' is declared but its value is never read.
+como/redvscode-main/hooks/useSpatialNavigation.tsx(3,64): error TS6133: 'resetNavDebounce' is declared but its value is never read.
+como/redvscode-main/hooks/useSpatialNavigation.tsx(168,10): error TS6133: 'getAllFocusables' is declared but its value is never read.
+como/redvscode-main/layouts/AdminLayout.tsx(1,27): error TS6133: 'useEffect' is declared but its value is never read.
+como/redvscode-main/pages/admin/Dashboard.tsx(117,148): error TS2322: Type '(value: number) => [string, "Receita"]' is not assignable to type 'Formatter<number, "Receita"> & ((value: number, name: "Receita", item: Payload<number, "Receita">, index: number, payload: Payload<number, "Receita">[]) => ReactNode | [...])'.
+  Type '(value: number) => [string, "Receita"]' is not assignable to type 'Formatter<number, "Receita">'.
+    Types of parameters 'value' and 'value' are incompatible.
+      Type 'number | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+como/redvscode-main/pages/admin/Finance.tsx(3,22): error TS6133: 'CreditCard' is declared but its value is never read.
+como/redvscode-main/pages/admin/Finance.tsx(3,34): error TS6133: 'TrendingUp' is declared but its value is never read.
+como/redvscode-main/pages/admin/Finance.tsx(3,53): error TS6133: 'Settings' is declared but its value is never read.
+como/redvscode-main/pages/admin/Finance.tsx(11,10): error TS6133: 'loading' is declared but its value is never read.
+como/redvscode-main/pages/admin/IPTV.tsx(3,14): error TS6133: 'Upload' is declared but its value is never read.
+como/redvscode-main/pages/admin/IPTV.tsx(3,59): error TS6133: 'CheckCircle' is declared but its value is never read.
+como/redvscode-main/pages/admin/IPTV.tsx(3,72): error TS6133: 'AlertTriangle' is declared but its value is never read.
+como/redvscode-main/pages/admin/P2PSettings.tsx(1,51): error TS6133: 'useMemo' is declared but its value is never read.
+como/redvscode-main/pages/admin/P2PSettings.tsx(6,47): error TS6133: 'RefreshCw' is declared but its value is never read.
+como/redvscode-main/pages/admin/StreamTester.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+como/redvscode-main/pages/admin/VOD.tsx(3,94): error TS6133: 'Sparkles' is declared but its value is never read.
+como/redvscode-main/pages/admin/VOD.tsx(5,25): error TS6133: 'getImageUrl' is declared but its value is never read.
+como/redvscode-main/pages/admin/VOD.tsx(497,15): error TS6133: 'platform' is declared but its value is never read.
+como/redvscode-main/pages/admin/VOD.tsx(1066,23): error TS6133: 'type' is declared but its value is never read.
+como/redvscode-main/pages/admin/VOD.tsx(1276,13): error TS6133: 'ids' is declared but its value is never read.
+como/redvscode-main/pages/admin/VOD.tsx(1437,51): error TS2322: Type 'string | null' is not assignable to type 'string | number | readonly string[] | undefined'.
+  Type 'null' is not assignable to type 'string | number | readonly string[] | undefined'.
+como/redvscode-main/pages/ChannelGuide.tsx(1,55): error TS6133: 'useCallback' is declared but its value is never read.
+como/redvscode-main/pages/ChannelGuide.tsx(65,10): error TS6133: 'tick' is declared but its value is never read.
+como/redvscode-main/pages/Home.tsx(129,10): error TS6133: 'currentIndex' is declared but its value is never read.
+como/redvscode-main/pages/Kids.tsx(217,9): error TS6133: 'heroBackdropUrl' is declared but its value is never read.
+como/redvscode-main/pages/LiveTV.tsx(3,116): error TS6133: 'X' is declared but its value is never read.
+como/redvscode-main/pages/LiveTV.tsx(3,153): error TS6133: 'Settings' is declared but its value is never read.
+como/redvscode-main/pages/LiveTV.tsx(3,163): error TS6133: 'Home' is declared but its value is never read.
+como/redvscode-main/pages/LiveTV.tsx(3,182): error TS6133: 'Volume2' is declared but its value is never read.
+como/redvscode-main/pages/LiveTV.tsx(4,1): error TS6192: All imports in import declaration are unused.
+como/redvscode-main/pages/LiveTV.tsx(15,3): error TS6133: 'EPGProgramme' is declared but its value is never read.
+como/redvscode-main/pages/LiveTV.tsx(23,7): error TS6133: 'useFocusable' is declared but its value is never read.
+como/redvscode-main/pages/LiveTV.tsx(118,10): error TS6133: 'epgTick' is declared but its value is never read.
+como/redvscode-main/pages/Movies.tsx(5,1): error TS6133: 'Film' is declared but its value is never read.
+como/redvscode-main/pages/Movies.tsx(22,12): error TS6133: 'featured' is declared but its value is never read.
+como/redvscode-main/pages/Plans.tsx(17,9): error TS6133: 'setPosition' is declared but its value is never read.
+como/redvscode-main/pages/Search.tsx(1,51): error TS6133: 'useMemo' is declared but its value is never read.
+como/redvscode-main/pages/Series.tsx(5,1): error TS6133: 'Tv' is declared but its value is never read.
+como/redvscode-main/pages/Series.tsx(22,10): error TS6133: 'featured' is declared but its value is never read.
+como/redvscode-main/pages/Settings.tsx(3,1): error TS6133: 'UserProfile' is declared but its value is never read.
+como/redvscode-main/pages/Settings.tsx(143,10): error TS6133: 'subscription' is declared but its value is never read.
+como/redvscode-main/pages/Settings.tsx(144,10): error TS6133: 'paymentMethods' is declared but its value is never read.
+como/redvscode-main/pages/Settings.tsx(1272,37): error TS6133: 'idx' is declared but its value is never read.
+como/redvscode-main/services/adminService.ts(191,63): error TS6133: 'search' is declared but its value is never read.
+como/redvscode-main/services/bufferPreloadService.ts(288,5): error TS6133: 'onStatus' is declared but its value is never read.
+como/redvscode-main/services/cacheService.ts(69,6): error TS6196: 'CacheEventType' is declared but never used.
+como/redvscode-main/services/p2pService.ts(116,11): error TS6133: 'activeContentId' is declared but its value is never read.
+como/redvscode-main/services/p2pService.ts(418,5): error TS6133: 'contentId' is declared but its value is never read.
+como/redvscode-main/services/p2pService.ts(419,5): error TS6133: 'index' is declared but its value is never read.
+como/redvscode-main/services/supabaseService.ts(502,9): error TS6133: 'totalDeleted' is declared but its value is never read.
+como/redvscode-main/services/tmdb.ts(3,7): error TS6133: 'API_KEY' is declared but its value is never read.
+como/redvscode-main/services/tmdbSync.ts(10,24): error TS6133: 'tmdb' is declared but its value is never read.
+como/redvscode-main/services/tmdbSync.ts(10,30): error TS6133: 'getMediaDetailsByID' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(1,7): error TS7022: '__vite__mapDeps' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+como/redvscode-main/src/index.tsx(1,24): error TS7006: Parameter 'i' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(1,1144): error TS7006: Parameter 'i' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,75): error TS2307: Cannot find module './vendor-ui-B3Q904Bv.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(2,147): error TS2307: Cannot find module './vendor-router-DU7qKgXk.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(2,195): error TS2307: Cannot find module './vendor-supabase-lHDrsOcV.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(2,228): error TS1345: An expression of type 'void' cannot be tested for truthiness.
+como/redvscode-main/src/index.tsx(2,516): error TS2339: Property 'tagName' does not exist on type 'Node'.
+como/redvscode-main/src/index.tsx(2,545): error TS2339: Property 'rel' does not exist on type 'Node'.
+como/redvscode-main/src/index.tsx(2,612): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,692): error TS2339: Property 'integrity' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,736): error TS2339: Property 'referrerPolicy' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,805): error TS2339: Property 'credentials' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,857): error TS2339: Property 'credentials' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,878): error TS2339: Property 'credentials' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,999): error TS2339: Property 'createRoot' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,1025): error TS2339: Property 'hydrateRoot' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,1073): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,1075): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,1077): error TS6133: 'r' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(2,1077): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,1137): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,1165): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,1366): error TS2339: Property 'nonce' does not exist on type 'Element'.
+como/redvscode-main/src/index.tsx(2,1398): error TS2322: Type 'Promise<any[]>' is not assignable to type 'Promise<void>'.
+  Type 'any[]' is not assignable to type 'void'.
+como/redvscode-main/src/index.tsx(2,1408): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,1458): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{}'.
+como/redvscode-main/src/index.tsx(2,1918): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,1981): error TS2339: Property 'payload' does not exist on type 'Event'.
+como/redvscode-main/src/index.tsx(2,2076): error TS1345: An expression of type 'void' cannot be tested for truthiness.
+como/redvscode-main/src/index.tsx(2,2097): error TS2339: Property 'status' does not exist on type 'never'.
+como/redvscode-main/src/index.tsx(2,2109): error TS2339: Property 'reason' does not exist on type 'never'.
+como/redvscode-main/src/index.tsx(2,2144): error TS7022: 'b' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+como/redvscode-main/src/index.tsx(2,2412): error TS7034: Variable 'x' implicitly has type 'any' in some locations where its type cannot be determined.
+como/redvscode-main/src/index.tsx(2,2439): error TS7005: Variable 'x' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,2477): error TS2551: Property 'webkitAudioContext' does not exist on type 'Window & typeof globalThis'. Did you mean 'AudioContext'?
+como/redvscode-main/src/index.tsx(2,4488): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,4803): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,4805): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,5396): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,5481): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,5583): error TS18046: 'e' is of type 'unknown'.
+como/redvscode-main/src/index.tsx(2,5585): error TS18046: 't' is of type 'unknown'.
+como/redvscode-main/src/index.tsx(2,5599): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,5601): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,5745): error TS18046: 'e' is of type 'unknown'.
+como/redvscode-main/src/index.tsx(2,5791): error TS18046: 't' is of type 'unknown'.
+como/redvscode-main/src/index.tsx(2,5843): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,5845): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,5847): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,5971): error TS7034: Variable 'o' implicitly has type 'any[]' in some locations where its type cannot be determined.
+como/redvscode-main/src/index.tsx(2,6095): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,6299): error TS7005: Variable 'o' implicitly has an 'any[]' type.
+como/redvscode-main/src/index.tsx(2,6312): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,6372): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,6374): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,6376): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,6876): error TS18048: 'c' is possibly 'undefined'.
+como/redvscode-main/src/index.tsx(2,6882): error TS18048: 'u' is possibly 'undefined'.
+como/redvscode-main/src/index.tsx(2,6921): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,7390): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,7392): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,7394): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,7654): error TS2339: Property 'focus' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,7690): error TS2339: Property 'closest' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,7808): error TS2339: Property 'focus' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,7844): error TS2339: Property 'closest' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,7921): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,8320): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,8322): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,8443): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,8511): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,8618): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,8655): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,9051): error TS2339: Property 'focus' does not exist on type 'Element'.
+como/redvscode-main/src/index.tsx(2,9405): error TS7034: Variable 'e' implicitly has type 'any[]' in some locations where its type cannot be determined.
+como/redvscode-main/src/index.tsx(2,9520): error TS7005: Variable 'e' implicitly has an 'any[]' type.
+como/redvscode-main/src/index.tsx(2,9547): error TS7005: Variable 'e' implicitly has an 'any[]' type.
+como/redvscode-main/src/index.tsx(2,9570): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,10159): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,10457): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,10487): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,10529): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,10571): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,10627): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,11917): error TS2339: Property 'getBoundingClientRect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,12284): error TS2339: Property 'getBoundingClientRect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,12532): error TS2339: Property 'getBoundingClientRect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,12790): error TS2339: Property 'getBoundingClientRect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,13178): error TS2554: Expected 1 arguments, but got 0.
+como/redvscode-main/src/index.tsx(2,14929): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,14980): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ BASE_URL: string; DEV: boolean; MODE: string; PROD: boolean; SSR: boolean; VITE_SUPABASE_ANON_KEY: string; VITE_SUPABASE_URL: string; VITE_TMDB_API_KEY: string; VITE_TMDB_READ_TOKEN: string; }'.
+como/redvscode-main/src/index.tsx(2,14992): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ BASE_URL: string; DEV: boolean; MODE: string; PROD: boolean; SSR: boolean; VITE_SUPABASE_ANON_KEY: string; VITE_SUPABASE_URL: string; VITE_TMDB_API_KEY: string; VITE_TMDB_READ_TOKEN: string; }'.
+como/redvscode-main/src/index.tsx(2,15585): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,16384): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,16520): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,16676): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,16805): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,16926): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,17048): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,17141): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,17268): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,17404): error TS6133: 'e' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(2,17404): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,17406): error TS6133: 't' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(2,17406): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,17842): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,17844): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,17924): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+como/redvscode-main/src/index.tsx(2,17959): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,18130): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,18301): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,18303): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,18487): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,18489): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,18673): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,18809): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,18945): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,19962): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,20114): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,20414): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,20832): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,20955): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,21445): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,21926): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,22105): error TS6133: 'e' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(2,22255): error TS6133: 'e' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(2,22590): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,22691): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,22815): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,22915): error TS6133: 'e' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(2,22915): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,22917): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,23067): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,23069): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,23412): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,23414): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,23749): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,23765): error TS7031: Binding element 'l' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,23876): error TS6133: 'y' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(2,24801): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,25381): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,25412): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,25592): error TS2339: Property 'focus' does not exist on type 'Element'.
+como/redvscode-main/src/index.tsx(2,26341): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,26372): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,26550): error TS2339: Property 'focus' does not exist on type 'Element'.
+como/redvscode-main/src/index.tsx(2,27814): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,28712): error TS7034: Variable 'Te' implicitly has type 'any' in some locations where its type cannot be determined.
+como/redvscode-main/src/index.tsx(2,28715): error TS7034: Variable 'Ie' implicitly has type 'any' in some locations where its type cannot be determined.
+como/redvscode-main/src/index.tsx(2,28785): error TS7005: Variable 'Te' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29321): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29323): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29325): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29328): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,29341): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,29356): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,29368): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,29411): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29413): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29415): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29418): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,29431): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,29446): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,29458): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,29538): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29540): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29813): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,29913): error TS7009: 'new' expression, whose target lacks a construct signature, implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30100): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30102): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30104): error TS7006: Parameter 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30245): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+como/redvscode-main/src/index.tsx(2,30292): error TS2339: Property 'children' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,30369): error TS2339: Property 'children' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,30436): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+como/redvscode-main/src/index.tsx(2,30443): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+como/redvscode-main/src/index.tsx(2,30448): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type 'Number'.
+  No index signature with a parameter of type 'string' was found on type 'Number'.
+como/redvscode-main/src/index.tsx(2,30528): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30606): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30608): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30744): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ "=": string; ":": string; }'.
+  No index signature with a parameter of type 'string' was found on type '{ "=": string; ":": string; }'.
+como/redvscode-main/src/index.tsx(2,30786): error TS7023: 'A' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+como/redvscode-main/src/index.tsx(2,30788): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30790): error TS7006: Parameter 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30792): error TS7006: Parameter 'a' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30794): error TS7006: Parameter 's' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,30796): error TS7006: Parameter 'o' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,31095): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,31239): error TS2339: Property 'key' does not exist on type 'true'.
+como/redvscode-main/src/index.tsx(2,31307): error TS2322: Type 'number' is not assignable to type 'boolean'.
+como/redvscode-main/src/index.tsx(2,31590): error TS2551: Property 'value' does not exist on type '"string" | "number" | "bigint" | "boolean" | "symbol" | "undefined" | "object" | "function"'. Did you mean 'valueOf'?
+  Property 'value' does not exist on type '"string"'.
+como/redvscode-main/src/index.tsx(2,31885): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,31887): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,31889): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,31916): error TS7034: Variable 'n' implicitly has type 'any[]' in some locations where its type cannot be determined.
+como/redvscode-main/src/index.tsx(2,31936): error TS7005: Variable 'n' implicitly has an 'any[]' type.
+como/redvscode-main/src/index.tsx(2,31953): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,31981): error TS7005: Variable 'n' implicitly has an 'any[]' type.
+como/redvscode-main/src/index.tsx(2,31994): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32054): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32124): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32497): error TS2339: Property 'Children' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32530): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32532): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32534): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32560): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(2,32596): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32614): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(2,32655): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32665): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(2,32678): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32711): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,32822): error TS2339: Property 'Component' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32837): error TS2339: Property 'Fragment' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32851): error TS2339: Property 'Profiler' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32865): error TS2339: Property 'PureComponent' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32884): error TS2339: Property 'StrictMode' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32900): error TS2339: Property 'Suspense' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32914): error TS2339: Property '__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32970): error TS2339: Property 'act' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,32979): error TS2339: Property 'cloneElement' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,33001): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,33003): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,33005): error TS7006: Parameter 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,33306): error TS2405: The left-hand side of a 'for...in' statement must be of type 'string' or 'any'.
+como/redvscode-main/src/index.tsx(2,33579): error TS2339: Property 'createContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,33602): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,33611): error TS2322: Type '{ $$typeof: symbol; _context: any; }' is not assignable to type 'null'.
+como/redvscode-main/src/index.tsx(2,33790): error TS2339: Property 'createElement' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,33809): error TS2339: Property 'createFactory' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,33832): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,33865): error TS2339: Property 'type' does not exist on type '(r: any, n: any) => { $$typeof: symbol; type: any; key: string | null; ref: any; props: {}; _owner: null; }'.
+como/redvscode-main/src/index.tsx(2,33878): error TS2339: Property 'createRef' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,33924): error TS2339: Property 'forwardRef' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,33944): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,33979): error TS2339: Property 'isValidElement' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,33999): error TS2339: Property 'lazy' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34013): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34079): error TS2339: Property 'memo' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34093): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34095): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34154): error TS2339: Property 'startTransition' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34179): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34201): error TS2322: Type '{}' is not assignable to type 'null'.
+como/redvscode-main/src/index.tsx(2,34253): error TS2339: Property 'unstable_act' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34271): error TS2339: Property 'useCallback' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34292): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34294): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34304): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34335): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34355): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34365): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34393): error TS2339: Property 'useDebugValue' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34423): error TS2339: Property 'useDeferredValue' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34449): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34459): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34493): error TS2339: Property 'useEffect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34512): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34514): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34524): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34553): error TS2339: Property 'useId' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34577): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34599): error TS2339: Property 'useImperativeHandle' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34628): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34630): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34632): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34642): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34683): error TS2339: Property 'useInsertionEffect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34711): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34713): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34723): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34761): error TS2339: Property 'useLayoutEffect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34786): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34788): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34798): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34833): error TS2339: Property 'useMemo' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34850): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34852): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34862): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34889): error TS2339: Property 'useReducer' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34909): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34911): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34913): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34923): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,34955): error TS2339: Property 'useRef' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,34971): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,34981): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,35005): error TS2339: Property 'useState' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,35023): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,35033): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,35059): error TS2339: Property 'useSyncExternalStore' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,35089): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,35091): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,35093): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(2,35103): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,35145): error TS2339: Property 'useTransition' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,35177): error TS18047: 'N.current' is possibly 'null'.
+como/redvscode-main/src/index.tsx(2,35207): error TS2339: Property 'version' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(2,35248): error TS7005: Variable 'Ie' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(11,175): error TS2339: Property '__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(11,295): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(11,297): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(11,299): error TS7006: Parameter 'o' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(11,450): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+como/redvscode-main/src/index.tsx(11,517): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+como/redvscode-main/src/index.tsx(11,524): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+como/redvscode-main/src/index.tsx(11,608): error TS2339: Property 'Fragment' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(11,622): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(11,631): error TS2339: Property 'jsxs' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(11,684): error TS7019: Rest parameter 'e' implicitly has an 'any[]' type.
+como/redvscode-main/src/index.tsx(11,774): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(11,825): error TS6133: 'e' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(11,825): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(11,827): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(11,829): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,13): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,109): error TS2339: Property 'forwardRef' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,191): error TS7031: Binding element 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,217): error TS7031: Binding element 's' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,228): error TS7031: Binding element 'o' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,236): error TS7006: Parameter 'l' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,243): error TS2339: Property 'createElement' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,422): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,424): error TS7031: Binding element 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,432): error TS2339: Property 'createElement' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,485): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,487): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,503): error TS2339: Property 'forwardRef' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,526): error TS7031: Binding element 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,534): error TS7006: Parameter 'a' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,549): error TS2339: Property 'createElement' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,1151): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,1164): error TS7031: Binding element 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,1174): error TS7031: Binding element 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,1191): error TS7031: Binding element 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,1389): error TS2339: Property 'jsxs' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,1484): error TS2339: Property 'jsxs' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,1545): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,1721): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,1793): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,2181): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(30,2269): error TS2339: Property 'jsxs' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,2330): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,2541): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,2564): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(30,2815): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,10): error TS7023: 'We' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+como/redvscode-main/src/index.tsx(47,22): error TS2630: Cannot assign to 'We' because it is a function.
+como/redvscode-main/src/index.tsx(47,53): error TS2555: Expected at least 1 arguments, but got 0.
+como/redvscode-main/src/index.tsx(47,69): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,216): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(47,221): error TS2345: Argument of type 'IArguments' is not assignable to parameter of type '[]'.
+como/redvscode-main/src/index.tsx(47,260): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,262): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,315): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,363): error TS2339: Property 'hash' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,427): error TS2339: Property 'search' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,469): error TS2339: Property 'pathname' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,502): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,504): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,506): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,508): error TS7006: Parameter 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,794): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,796): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,834): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,836): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,904): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,906): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,958): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,989): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,991): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,993): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,995): error TS7006: Parameter 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,1056): error TS2554: Expected 0 arguments, but got 2.
+como/redvscode-main/src/index.tsx(47,1687): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,1965): error TS2339: Property 'Pop' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,1978): error TS2339: Property 'Push' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,1993): error TS2339: Property 'Replace' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,2028): error TS2339: Property 'data' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,2043): error TS2339: Property 'deferred' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,2066): error TS2339: Property 'redirect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,2089): error TS2339: Property 'error' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(47,2112): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(47,2158): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,10): error TS7023: 'ut' implicitly has return type 'any' because it does not have a return type annotation and is referenced directly or indirectly in one of its return expressions.
+como/redvscode-main/src/index.tsx(58,22): error TS2630: Cannot assign to 'ut' because it is a function.
+como/redvscode-main/src/index.tsx(58,53): error TS2555: Expected at least 1 arguments, but got 0.
+como/redvscode-main/src/index.tsx(58,69): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,216): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+como/redvscode-main/src/index.tsx(58,221): error TS2345: Argument of type 'IArguments' is not assignable to parameter of type '[]'.
+como/redvscode-main/src/index.tsx(58,256): error TS2339: Property 'createContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,282): error TS2339: Property 'createContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,308): error TS2339: Property 'createContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,334): error TS2339: Property 'createContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,419): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,461): error TS2554: Expected 2 arguments, but got 1.
+como/redvscode-main/src/index.tsx(58,471): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,507): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,513): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,539): error TS2339: Property 'useLayoutEffect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,594): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,663): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,688): error TS2554: Expected 2 arguments, but got 1.
+como/redvscode-main/src/index.tsx(58,698): error TS2554: Expected 0 arguments, but got 1.
+como/redvscode-main/src/index.tsx(58,759): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,784): error TS2554: Expected 2 arguments, but got 1.
+como/redvscode-main/src/index.tsx(58,847): error TS2554: Expected 2 arguments, but got 1.
+como/redvscode-main/src/index.tsx(58,866): error TS2554: Expected 0 arguments, but got 1.
+como/redvscode-main/src/index.tsx(58,893): error TS2339: Property 'useRef' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,937): error TS2339: Property 'useCallback' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,958): error TS7006: Parameter 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,960): error TS7006: Parameter 'a' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,1043): error TS2554: Expected 0 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,1092): error TS2554: Expected 2 arguments, but got 1.
+como/redvscode-main/src/index.tsx(58,1108): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,1160): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,1190): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,1275): error TS2339: Property 'useRef' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,1319): error TS2339: Property 'useCallback' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,1340): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,1342): error TS7006: Parameter 'a' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,1635): error TS7022: '_t' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+como/redvscode-main/src/index.tsx(58,1762): error TS7022: 'bt' implicitly has type 'any' because it does not have a type annotation and is referenced directly or indirectly in its own initializer.
+como/redvscode-main/src/index.tsx(58,2123): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,2173): error TS2554: Expected 2 arguments, but got 1.
+como/redvscode-main/src/index.tsx(58,2200): error TS6133: 'o' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2206): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2236): error TS2339: Property 'useContext' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2356): error TS2339: Property 'useEffect' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2476): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,2522): error TS6133: 'a' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2524): error TS6133: 's' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2530): error TS2339: Property 'useState' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2605): error TS6133: 'o' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2607): error TS6133: 'i' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2613): error TS2339: Property 'useState' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2627): error TS6133: 'l' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2629): error TS6133: 'c' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2635): error TS2339: Property 'useState' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2649): error TS6133: 'u' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2651): error TS6133: 'd' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,2657): error TS2339: Property 'useState' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2682): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2772): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2870): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2877): error TS2339: Property 'Fragment' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,2903): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,3001): error TS2339: Property 'jsxs' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,3131): error TS2339: Property 'jsxs' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,3212): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,3258): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,3334): error TS2339: Property 'jsxs' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,3420): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,3461): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,3514): error TS2339: Property 'jsx' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,4368): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,4673): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,4675): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,5626): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,5904): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,5906): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,6487): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,6489): error TS6133: 't' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,6489): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,6647): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,6649): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,6651): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,6694): error TS2339: Property 'name' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,6729): error TS2339: Property 'is_kids' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,6774): error TS2339: Property 'avatar_color' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,6832): error TS2339: Property 'parental_rating' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,6893): error TS2339: Property 'parental_pin' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,6952): error TS2339: Property 'parental_enabled' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,7017): error TS2339: Property 'maturity_level' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,7102): error TS2339: Property 'avatar_url' does not exist on type '{}'.
+como/redvscode-main/src/index.tsx(58,7385): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7387): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7457): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7459): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7461): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7568): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7570): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7676): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7822): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,7834): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,9731): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,9733): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,10180): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,10872): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,11103): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,11321): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,11438): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,11684): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,12097): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,12099): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,12352): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,13301): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,13403): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,13405): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,13924): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,13926): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,14120): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,14122): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,14552): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,14554): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,15098): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,15107): error TS7034: Variable 't' implicitly has type 'any[]' in some locations where its type cannot be determined.
+como/redvscode-main/src/index.tsx(58,15202): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,15558): error TS7005: Variable 't' implicitly has an 'any[]' type.
+como/redvscode-main/src/index.tsx(58,15572): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,15608): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,15652): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,15851): error TS6133: 'e' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,16048): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,16394): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,16544): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,17062): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,17072): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ 28: string; 12: string; 16: string; 35: string; 80: string; 99: string; 18: string; 10751: string; 14: string; 36: string; 27: string; 10402: string; 9648: string; 10749: string; 878: string; 10770: string; 53: string; ... 9 more ...; 10768: string; }'.
+como/redvscode-main/src/index.tsx(58,17106): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,17108): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,17564): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,17831): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18000): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18218): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18254): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18315): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18352): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18396): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18519): error TS6133: 'e' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,18582): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18584): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18689): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18906): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18908): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18910): error TS7006: Parameter 'r' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,18912): error TS7006: Parameter 'n' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,19348): error TS6133: 'e' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,19496): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,19530): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,19773): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,19813): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,19937): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,19984): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,20102): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,20149): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,20739): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,20857): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,20907): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,20971): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,21020): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,22139): error TS7031: Binding element 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,22622): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,22831): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,22907): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,22920): error TS2307: Cannot find module './Profiles-xbkp2nvu.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,22989): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23002): error TS2307: Cannot find module './Home-C6YIrZ2t.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23077): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23090): error TS2307: Cannot find module './Movies-DST92C0L.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23168): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23181): error TS2307: Cannot find module './Series-BTrvRjVf.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23259): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23272): error TS2307: Cannot find module './Kids-BHcgRO6g.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23346): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23359): error TS2307: Cannot find module './MyList-BYziRIhD.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23433): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23446): error TS2307: Cannot find module './LiveTV-D1tqHvT7.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23514): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23527): error TS2307: Cannot find module './Details-D0xZbV9t.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23603): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23616): error TS2307: Cannot find module './Player-L2g1hAFf.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23688): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23701): error TS2307: Cannot find module './Settings-B1bvAbWA.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23774): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23787): error TS2307: Cannot find module './Search-CFn_IE-_.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23861): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23874): error TS2307: Cannot find module './Dashboard-CisfteN2.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,23954): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,23967): error TS2307: Cannot find module './Subscribers-BGjJtXK9.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24046): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24059): error TS2307: Cannot find module './Finance-bWY15LLV.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24131): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24144): error TS2307: Cannot find module './IPTV-4A3EyQYU.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24216): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24229): error TS2307: Cannot find module './VOD-DUas3Kpg.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24299): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24312): error TS2307: Cannot find module './Resellers-AvavvKEh.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24389): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24402): error TS2307: Cannot find module './Security-CQukJ4Qx.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24478): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24491): error TS2307: Cannot find module './Settings-COWylqCr.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24567): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24580): error TS2307: Cannot find module './CatalogControl-YhS4mwHo.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24656): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24669): error TS2307: Cannot find module './Ingestion-iYACR4VM.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24743): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24756): error TS2307: Cannot find module './StreamTester-DhbPVkiM.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,24830): error TS2554: Expected 3 arguments, but got 2.
+como/redvscode-main/src/index.tsx(58,24843): error TS2307: Cannot find module './P2PSettings-BFhQN31h.js' or its corresponding type declarations.
+como/redvscode-main/src/index.tsx(58,26138): error TS6133: 'v' is declared but its value is never read.
+como/redvscode-main/src/index.tsx(58,26694): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,26733): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,28161): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,28438): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,29479): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,29773): error TS2339: Property '__canExitApp' does not exist on type 'Window & typeof globalThis'.
+como/redvscode-main/src/index.tsx(58,30042): error TS2339: Property '__canExitApp' does not exist on type 'Window & typeof globalThis'.
+como/redvscode-main/src/index.tsx(58,30066): error TS7006: Parameter 't' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,33109): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,33240): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,33361): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,33456): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,33536): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,33657): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,33932): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,34089): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,34321): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,34350): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,34948): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,35269): error TS2339: Property '__canExitApp' does not exist on type 'Window & typeof globalThis'.
+como/redvscode-main/src/index.tsx(58,35296): error TS7006: Parameter 'e' implicitly has an 'any' type.
+como/redvscode-main/src/index.tsx(58,35354): error TS2339: Property '__canExitApp' does not exist on type 'Window & typeof globalThis'.
+como/redvscode-main/vite.config.ts(6,16): error TS2321: Excessive stack depth comparing types 'Plugin<any>[]' and 'PluginOption'.
+como/redvscode-main/vite.config.ts(6,16): error TS2321: Excessive stack depth comparing types '{ server: { port: number; host: true; strictPort: false; }; plugins: (Plugin<any>[] | Plugin<any>[])[]; resolve: { alias: { '@': string; }; }; build: { target: string; sourcemap: false; minify: "terser"; ... 4 more ...; assetsInlineLimit: number; }; optimizeDeps: { ...; }; }' and 'UserConfig'.
+como/redvscode-main/vite.config.ts(12,15): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Type 'Plugin<any>[]' is not assignable to type 'PluginOption'.
+      Type 'Plugin<any>[]' is not assignable to type 'PluginOption[]'.
+        Type 'Plugin<any>' is not assignable to type 'PluginOption'.
+          Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").Plugin<any>' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/vite/dist/node/index").Plugin<any>'.
+            Types of property 'hotUpdate' are incompatible.
+              Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/rollup/dist/rollup").ObjectHook<(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>> |...' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/rollup/dist/rollup").ObjectHook<(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/vite/dist/node/index").HotUpdateOptions) =>...'.
+                Type '(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>' is not assignable to type 'ObjectHook<(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>> | undefined'.
+                  Type '(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>' is not assignable to type '(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>'.
+                    The 'this' types of each signature are incompatible.
+                      Type 'HotUpdatePluginContext' is not assignable to type 'HotUpdatePluginContext'. Two different types with this name exist, but they are unrelated.
+                        The types of 'environment.pluginContainer.environment' are incompatible between these types.
+                          Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/vite/dist/node/index").Environment' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").Environment'.
+                            Type 'DevEnvironment' is not assignable to type 'Environment'.
+                              Excessive stack depth comparing types 'Plugin<any>[]' and 'PluginOption'.
+como/redvscode-main/vite.config.ts(12,24): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Type 'Plugin<any>[]' is not assignable to type 'PluginOption'.
+      Type 'Plugin<any>[]' is not assignable to type 'PluginOption[]'.
+        Type 'Plugin<any>' is not assignable to type 'PluginOption'.
+          Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").Plugin<any>' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/vite/dist/node/index").Plugin<any>'.
+            Types of property 'hotUpdate' are incompatible.
+              Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/rollup/dist/rollup").ObjectHook<(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>> |...' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/rollup/dist/rollup").ObjectHook<(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/vite/dist/node/index").HotUpdateOptions) =>...'.
+                Type '(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>' is not assignable to type 'ObjectHook<(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>> | undefined'.
+                  Type '(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>' is not assignable to type '(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>'.
+                    The 'this' types of each signature are incompatible.
+                      Type 'HotUpdatePluginContext' is not assignable to type 'HotUpdatePluginContext'. Two different types with this name exist, but they are unrelated.
+                        The types of 'environment.pluginContainer.environment' are incompatible between these types.
+                          Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/como/redvscode-main/node_modules/vite/dist/node/index").Environment' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").Environment'.
+                            Type 'DevEnvironment' is not assignable to type 'Environment'.
+                              Excessive stack depth comparing types 'Plugin<any>[]' and 'PluginOption'.
+components/AdminLoginModal.tsx(10,69): error TS6133: 'onSuccess' is declared but its value is never read.
+components/ErrorBoundary.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+components/Futebol/index.ts(1,10): error TS2305: Module '"./Hero"' has no exported member 'default'.
+components/HamburgerMenu.tsx(1,38): error TS6133: 'useCallback' is declared but its value is never read.
+components/HamburgerMenu.tsx(10,5): error TS6133: 'User' is declared but its value is never read.
+components/HamburgerMenu.tsx(17,42): error TS6133: 'playNavigateSound' is declared but its value is never read.
+components/MediaCard.tsx(4,31): error TS6133: 'getImageUrl' is declared but its value is never read.
+components/MediaCard.tsx(29,83): error TS6133: 'size' is declared but its value is never read.
+components/player/PlayerControls.tsx(23,57): error TS6133: 'mediaYear' is declared but its value is never read.
+components/player/PlayerControls.tsx(23,68): error TS6133: 'mediaType' is declared but its value is never read.
+components/player/PlayerControls.tsx(24,13): error TS6133: 'onClose' is declared but its value is never read.
+components/player/PlayerOverlays.tsx(15,15): error TS2322: Type 'RefObject<HTMLButtonElement | null>' is not assignable to type 'LegacyRef<HTMLButtonElement> | undefined'.
+  Type 'RefObject<HTMLButtonElement | null>' is not assignable to type 'RefObject<HTMLButtonElement>'.
+    Type 'HTMLButtonElement | null' is not assignable to type 'HTMLButtonElement'.
+      Type 'null' is not assignable to type 'HTMLButtonElement'.
+components/TrailerBanner.tsx(28,51): error TS2345: Argument of type 'number | undefined' is not assignable to parameter of type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+components/VideoCard.tsx(3,35): error TS6133: 'Clock' is declared but its value is never read.
+components/VideoCard.tsx(4,44): error TS6133: 'PLACEHOLDER_POSTER' is declared but its value is never read.
+components/VideoCard.tsx(119,10): error TS6133: 'imageLoaded' is declared but its value is never read.
+components/VideoPlayer/P2PPlayer.tsx(3,16): error TS6133: 'WifiOff' is declared but its value is never read.
+components/VideoPlayer/P2PPlayer.tsx(32,3): error TS6133: 'streamUrl' is declared but its value is never read.
+components/VideoPlayer/P2PPlayer.tsx(34,3): error TS6133: 'compact' is declared but its value is never read.
+components/VideoPlayer/SubtitleManager.tsx(1,59): error TS6133: 'useMemo' is declared but its value is never read.
+components/VirtualGrid.tsx(1,35): error TS6133: 'useCallback' is declared but its value is never read.
+components/VirtualGrid.tsx(4,16): error TS6133: 'Search' is declared but its value is never read.
+components/VirtualGrid.tsx(93,3): error TS6133: 'showProgress' is declared but its value is never read.
+components/VirtualGrid.tsx(95,3): error TS6133: 'pageSize' is declared but its value is never read.
+components/VirtualGrid.tsx(108,9): error TS6133: 'scrollContainerRef' is declared but its value is never read.
+components/VirtualGrid.tsx(140,9): error TS6133: 'totalHeight' is declared but its value is never read.
+contexts/CatalogContext.tsx(77,11): error TS6133: 'usedCache' is declared but its value is never read.
+execute_sql_direct.ts(32,5): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(input: string | URL | Request, init?: RequestInit | undefined): Promise<Response>', gave the following error.
+    Type '{ 'Content-Type': string; apikey: string | undefined; Authorization: string; }' is not assignable to type 'HeadersInit | undefined'.
+      Type '{ 'Content-Type': string; apikey: string | undefined; Authorization: string; }' is not assignable to type 'undefined'.
+  Overload 2 of 2, '(input: URL | RequestInfo, init?: RequestInit | undefined): Promise<Response>', gave the following error.
+    Type '{ 'Content-Type': string; apikey: string | undefined; Authorization: string; }' is not assignable to type 'HeadersInit | undefined'.
+      Type '{ 'Content-Type': string; apikey: string | undefined; Authorization: string; }' is not assignable to type 'undefined'.
+features/futebol/components/FutebolArtilharia.tsx(10,79): error TS6133: 'idx' is declared but its value is never read.
+features/futebol/futebolService.ts(1,19): error TS6133: 'fetchAllEPG' is declared but its value is never read.
+features/futebol/services/broadcastMatcher.ts(189,21): error TS2339: Property 'channel' does not exist on type 'never'.
+features/futebol/services/broadcastMatcher.ts(190,19): error TS2339: Property 'programme' does not exist on type 'never'.
+features/futebol/services/broadcastMatcher.ts(191,18): error TS2339: Property 'programme' does not exist on type 'never'.
+features/futebol/services/broadcastMatcher.ts(192,19): error TS2339: Property 'programme' does not exist on type 'never'.
+features/futebol/services/futebolService.ts(444,28): error TS2345: Argument of type 'string | null' is not assignable to parameter of type 'string'.
+  Type 'null' is not assignable to type 'string'.
+features/futebol/services/futebolService.ts(448,26): error TS2345: Argument of type 'string | null' is not assignable to parameter of type 'string'.
+  Type 'null' is not assignable to type 'string'.
+features/livetv/components/ChannelItem.tsx(31,3): error TS6133: 'onOpenEPG' is declared but its value is never read.
+features/livetv/components/ChannelList.tsx(37,3): error TS6133: 'onSearchClick' is declared but its value is never read.
+features/livetv/components/ChannelList.tsx(39,3): error TS6133: 'focusedHeaderIndex' is declared but its value is never read.
+features/livetv/components/EPGPanel.tsx(16,73): error TS6133: 'setShowChannelGuide' is declared but its value is never read.
+features/livetv/constants.ts(6,103): error TS6133: 'Clock' is declared but its value is never read.
+features/livetv/constants.ts(6,118): error TS6133: 'MonitorPlay' is declared but its value is never read.
+features/livetv/hooks/useLiveTVFocus.ts(8,1): error TS6192: All imports in import declaration are unused.
+features/livetv/hooks/useLiveTVFocus.ts(17,32): error TS6133: 'opts' is declared but its value is never read.
+features/livetv/model/channelFilters.ts(20,3): error TS6133: 'categories' is declared but its value is never read.
+hooks/useCatalogLoader.ts(49,3): error TS6133: 'isTrial' is declared but its value is never read.
+hooks/useExitConfirm.ts(10,27): error TS6133: 'playBackSound' is declared but its value is never read.
+hooks/useExitConfirm.ts(17,47): error TS6133: 'onBack' is declared but its value is never read.
+hooks/useRemoteControl.tsx(2,61): error TS6133: 'playErrorSound' is declared but its value is never read.
+hooks/useRemoteControl.tsx(154,5): error TS6133: 'onUp' is declared but its value is never read.
+hooks/useRemoteControl.tsx(155,5): error TS6133: 'onDown' is declared but its value is never read.
+hooks/useRemoteControl.tsx(156,5): error TS6133: 'onLeft' is declared but its value is never read.
+hooks/useRemoteControl.tsx(157,5): error TS6133: 'onRight' is declared but its value is never read.
+hooks/useRemoteControl.tsx(158,5): error TS6133: 'onEnter' is declared but its value is never read.
+hooks/useRemoteControl.tsx(159,5): error TS6133: 'onBack' is declared but its value is never read.
+hooks/useRemoteControl.tsx(160,5): error TS6133: 'onPlayPause' is declared but its value is never read.
+hooks/useRemoteControl.tsx(161,5): error TS6133: 'onStop' is declared but its value is never read.
+hooks/useRemoteControl.tsx(162,5): error TS6133: 'onFastForward' is declared but its value is never read.
+hooks/useRemoteControl.tsx(163,5): error TS6133: 'onRewind' is declared but its value is never read.
+hooks/useRemoteControl.tsx(164,5): error TS6133: 'onVolumeUp' is declared but its value is never read.
+hooks/useRemoteControl.tsx(165,5): error TS6133: 'onVolumeDown' is declared but its value is never read.
+hooks/useRemoteControl.tsx(166,5): error TS6133: 'onMute' is declared but its value is never read.
+hooks/useRemoteControl.tsx(167,5): error TS6133: 'onContextMenu' is declared but its value is never read.
+hooks/useRemoteControl.tsx(168,5): error TS6133: 'onHome' is declared but its value is never read.
+hooks/useRemoteControl.tsx(169,5): error TS6133: 'onInfo' is declared but its value is never read.
+hooks/useRemoteControl.tsx(170,5): error TS6133: 'customShortcuts' is declared but its value is never read.
+hooks/useRemoteControl.tsx(171,5): error TS6133: 'enableCircular' is declared but its value is never read.
+hooks/useRemoteControl.tsx(172,5): error TS6133: 'enableSound' is declared but its value is never read.
+hooks/useSpatialNavigation.tsx(3,64): error TS6133: 'resetNavDebounce' is declared but its value is never read.
+hooks/useSpatialNavigation.tsx(181,10): error TS6133: 'getAllFocusables' is declared but its value is never read.
+mobile/components/MobileLayout.tsx(2,10): error TS6133: 'useNavigate' is declared but its value is never read.
+mobile/components/MobileMediaRow.tsx(13,82): error TS6133: 'variant' is declared but its value is never read.
+mobile/pages/MobileLibrary.tsx(2,16): error TS6133: 'Bookmark' is declared but its value is never read.
+mobile/pages/MobileLibrary.tsx(2,50): error TS6133: 'Info' is declared but its value is never read.
+mobile/pages/MobileLibrary.tsx(2,62): error TS6133: 'Trash2' is declared but its value is never read.
+mobile/pages/MobileLibrary.tsx(2,70): error TS6133: 'ArrowRight' is declared but its value is never read.
+mobile/pages/MobileLiveTV.tsx(2,24): error TS6133: 'Play' is declared but its value is never read.
+mobile/pages/MobilePlayer.tsx(9,31): error TS6133: 'fetchSeriesCredits' is declared but its value is never read.
+mobile/pages/MobilePlayer.tsx(9,51): error TS6133: 'getImageUrl' is declared but its value is never read.
+mobileapp/mobile-main/mobile-main/src/pages/Details.tsx(55,9): error TS6133: 'director' is declared but its value is never read.
+mobileapp/src/api/server.ts(7,20): error TS2307: Cannot find module 'helmet' or its corresponding type declarations.
+mobileapp/src/api/server.ts(8,18): error TS2307: Cannot find module 'cors' or its corresponding type declarations.
+mobileapp/src/api/server.ts(10,18): error TS2307: Cannot find module 'node-cron' or its corresponding type declarations.
+mobileapp/src/api/server.ts(13,29): error TS2307: Cannot find module './routes/standings.js' or its corresponding type declarations.
+mobileapp/src/api/server.ts(14,27): error TS2307: Cannot find module './routes/matches.js' or its corresponding type declarations.
+mobileapp/src/api/server.ts(15,27): error TS2307: Cannot find module './routes/scorers.js' or its corresponding type declarations.
+mobileapp/src/api/server.ts(16,25): error TS2307: Cannot find module './routes/teams.js' or its corresponding type declarations.
+mobileapp/src/api/server.ts(17,30): error TS2307: Cannot find module './routes/broadcasts.js' or its corresponding type declarations.
+mobileapp/src/api/server.ts(20,35): error TS2307: Cannot find module './services/cache.js' or its corresponding type declarations.
+mobileapp/src/api/server.ts(21,31): error TS2307: Cannot find module './services/updater.js' or its corresponding type declarations.
+mobileapp/src/api/server.ts(76,15): error TS6133: 'res' is declared but its value is never read.
+mobileapp/src/api/server.ts(89,21): error TS6133: 'req' is declared but its value is never read.
+mobileapp/src/api/server.ts(98,15): error TS6133: 'req' is declared but its value is never read.
+mobileapp/src/api/server.ts(113,10): error TS7006: Parameter 'err' implicitly has an 'any' type.
+mobileapp/src/api/server.ts(113,15): error TS6133: 'req' is declared but its value is never read.
+mobileapp/src/api/server.ts(113,15): error TS7006: Parameter 'req' implicitly has an 'any' type.
+mobileapp/src/api/server.ts(113,20): error TS7006: Parameter 'res' implicitly has an 'any' type.
+mobileapp/src/api/server.ts(113,25): error TS6133: 'next' is declared but its value is never read.
+mobileapp/src/api/server.ts(113,25): error TS7006: Parameter 'next' implicitly has an 'any' type.
+mobileapp/src/api/server.ts(122,10): error TS6133: 'req' is declared but its value is never read.
+mobileapp/src/contexts/CatalogContext.tsx(77,11): error TS6133: 'usedCache' is declared but its value is never read.
+mobileapp/src/hooks/useCatalogLoader.ts(49,3): error TS6133: 'isTrial' is declared but its value is never read.
+mobileapp/src/hooks/useExitConfirm.ts(10,27): error TS6133: 'playBackSound' is declared but its value is never read.
+mobileapp/src/hooks/useExitConfirm.ts(17,47): error TS6133: 'onBack' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(2,61): error TS6133: 'playErrorSound' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(154,5): error TS6133: 'onUp' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(155,5): error TS6133: 'onDown' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(156,5): error TS6133: 'onLeft' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(157,5): error TS6133: 'onRight' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(158,5): error TS6133: 'onEnter' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(159,5): error TS6133: 'onBack' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(160,5): error TS6133: 'onPlayPause' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(161,5): error TS6133: 'onStop' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(162,5): error TS6133: 'onFastForward' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(163,5): error TS6133: 'onRewind' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(164,5): error TS6133: 'onVolumeUp' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(165,5): error TS6133: 'onVolumeDown' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(166,5): error TS6133: 'onMute' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(167,5): error TS6133: 'onContextMenu' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(168,5): error TS6133: 'onHome' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(169,5): error TS6133: 'onInfo' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(170,5): error TS6133: 'customShortcuts' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(171,5): error TS6133: 'enableCircular' is declared but its value is never read.
+mobileapp/src/hooks/useRemoteControl.tsx(172,5): error TS6133: 'enableSound' is declared but its value is never read.
+mobileapp/src/hooks/useSpatialNavigation.tsx(3,64): error TS6133: 'resetNavDebounce' is declared but its value is never read.
+mobileapp/src/hooks/useSpatialNavigation.tsx(181,10): error TS6133: 'getAllFocusables' is declared but its value is never read.
+mobileapp/src/hooks/useVODCrud.ts(9,23): error TS2307: Cannot find module '../../types' or its corresponding type declarations.
+mobileapp/src/hooks/useVODCrud.ts(19,8): error TS2307: Cannot find module '../../services/supabaseService' or its corresponding type declarations.
+mobileapp/src/hooks/useVODCrud.ts(20,24): error TS2307: Cannot find module '../../utils/logger' or its corresponding type declarations.
+mobileapp/src/hooks/useVODCrud.ts(21,26): error TS2307: Cannot find module '../../components/Toast' or its corresponding type declarations.
+mobileapp/src/hooks/useVODFilters.ts(8,23): error TS2307: Cannot find module '../../types' or its corresponding type declarations.
+mobileapp/src/hooks/useVODFilters.ts(9,39): error TS2307: Cannot find module '../../utils/mediaUtils' or its corresponding type declarations.
+mobileapp/src/hooks/useVODFilters.ts(54,41): error TS7006: Parameter 'g' implicitly has an 'any' type.
+mobileapp/src/pages/Details.tsx(55,9): error TS6133: 'director' is declared but its value is never read.
+mobileapp/src/services/brasileiraoApi.ts(10,7): error TS6133: 'API_AVAILABLE' is declared but its value is never read.
+mobileapp/src/services/cacheService.ts(70,6): error TS6196: 'CacheEventType' is declared but never used.
+mobileapp/src/services/epg/epgService.ts(165,49): error TS7016: Could not find a declaration file for module 'xml2js'. 'C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/xml2js/lib/xml2js.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/xml2js` if it exists or add a new declaration (.d.ts) file containing `declare module 'xml2js';`
+mobileapp/src/services/p2pService.ts(117,11): error TS6133: 'activeContentId' is declared but its value is never read.
+mobileapp/src/services/p2pService.ts(419,5): error TS6133: 'contentId' is declared but its value is never read.
+mobileapp/src/services/p2pService.ts(420,5): error TS6133: 'index' is declared but its value is never read.
+mobileapp/src/services/streamService.ts(4,21): error TS6133: 'whenTrustedAsync' is declared but its value is never read.
+mobileapp/src/services/supabaseService.ts(3,17): error TS6133: 'UserProfile' is declared but its value is never read.
+mobileapp/src/services/supabaseService.ts(6,10): error TS6133: 'isTrusted' is declared but its value is never read.
+mobileapp/src/services/supabaseService.ts(6,34): error TS6133: 'requireTrust' is declared but its value is never read.
+mobileapp/src/services/supabaseService.ts(26,7): error TS2403: Subsequent variable declarations must have the same type.  Variable '__supabase_client__' must be of type 'SupabaseClient<any, "public", "public", any, any> | undefined', but here has type 'SupabaseClient<any, "public", "public", any, any> | undefined'.
+mobileapp/src/services/supabaseService.ts(764,9): error TS6133: 'totalDeleted' is declared but its value is never read.
+mobileapp/src/services/tmdbSync.ts(10,24): error TS6133: 'tmdb' is declared but its value is never read.
+mobileapp/src/services/tmdbSync.ts(10,30): error TS6133: 'getMediaDetailsByID' is declared but its value is never read.
+mobileapp/src/utils/antiReverse.ts(96,18): error TS6133: 'isDebuggerPresent' is declared but its value is never read.
+mobileapp/src/utils/antiReverse.ts(108,18): error TS6133: 'detectDevToolsResize' is declared but its value is never read.
+mobileapp/src/utils/antiReverse.ts(130,18): error TS6133: 'blockContextMenu' is declared but its value is never read.
+mobileapp/src/utils/antiReverse.ts(141,18): error TS6133: 'blockShortcuts' is declared but its value is never read.
+mobileapp/src/utils/channelLogoDebug.ts(22,11): error TS6133: 'response' is declared but its value is never read.
+mobileapp/src/utils/deviceSecurity.ts(7,1): error TS6133: 'logger' is declared but its value is never read.
+mobileapp/src/utils/deviceSecurity.ts(38,14): error TS6133: 'path' is declared but its value is never read.
+mobileapp/src/utils/deviceSecurity.ts(46,9): error TS6133: 'rootApps' is declared but its value is never read.
+mobileapp/src/utils/deviceSecurity.ts(82,9): error TS6133: 'hardwareChecks' is declared but its value is never read.
+mobileapp/src/utils/deviceSecurity.ts(141,9): error TS6133: 'criticalFunctions' is declared but its value is never read.
+mobileapp/src/utils/deviceSecurity.ts(222,41): error TS6133: 'intervalMs' is declared but its value is never read.
+mobileapp/src/utils/securityGate.ts(55,5): error TS6133: 'derivedToken' is declared but its value is never read.
+mobileapp/src/utils/securityGate.ts(79,10): error TS6133: 'deriveToken' is declared but its value is never read.
+mobileapp/src/utils/securityGate.ts(110,44): error TS6133: 'value' is declared but its value is never read.
+mobileapp/src/utils/securityGate.ts(200,30): error TS6133: 'operation' is declared but its value is never read.
+mobileapp/src/utils/securityLogger.ts(6,1): error TS6133: 'supabase' is declared but its value is never read.
+mobileapp/src/utils/securityLogger.ts(7,1): error TS6133: 'getDeviceFingerprint' is declared but its value is never read.
+mobileapp/src/utils/securityLogger.ts(34,16): error TS6133: 'getUserIP' is declared but its value is never read.
+mobileapp/vite.config.ts(6,29): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' is not assignable to parameter of type 'UserConfigExport'.
+      Type '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' is not assignable to type 'UserConfigFnObject'.
+        Call signature return types '{ plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' and 'UserConfig' are incompatible.
+          The types of 'plugins' are incompatible between these types.
+            Type '(Plugin<any>[] | Plugin<any>[])[]' is not assignable to type 'PluginOption[]'.
+              Type 'Plugin<any>[] | Plugin<any>[]' is not assignable to type 'PluginOption'.
+                Type 'Plugin<any>[]' is not assignable to type 'PluginOption'.
+                  Type 'Plugin<any>[]' is not assignable to type 'PluginOption[]'.
+                    Type 'Plugin<any>' is not assignable to type 'PluginOption'.
+                      Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").Plugin<any>' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/Nova pasta/node_modules/vite/dist/node/index").Plugin<any>'.
+                        Types of property 'hotUpdate' are incompatible.
+                          Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/rollup/dist/rollup").ObjectHook<(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>> |...' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/rollup/dist/rollup").ObjectHook<(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/Nova pasta/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Prom...'.
+                            Type '(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>' is not assignable to type 'ObjectHook<(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>> | undefined'.
+                              Type '(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>' is not assignable to type '(this: HotUpdatePluginContext, options: import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/Nova pasta/node_modules/vite/dist/node/index").HotUpdateOptions) => void | ... 1 more ... | Promise<...>'.
+                                The 'this' types of each signature are incompatible.
+                                  Type 'HotUpdatePluginContext' is not assignable to type 'HotUpdatePluginContext'. Two different types with this name exist, but they are unrelated.
+                                    The types of 'environment.pluginContainer.environment' are incompatible between these types.
+                                      Type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/Nova pasta/node_modules/vite/dist/node/index").Environment' is not assignable to type 'import("C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/vite/dist/node/index").Environment'.
+                                        Type 'DevEnvironment' is not assignable to type 'Environment'.
+Nova pasta/src/App.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+Nova pasta/src/App.tsx(2,46): error TS6133: 'Play' is declared but its value is never read.
+Nova pasta/src/App.tsx(74,29): error TS6133: 'e' is declared but its value is never read.
+Nova pasta/vite.config.ts(6,16): error TS2321: Excessive stack depth comparing types '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' and 'UserConfigFnObject'.
+Nova pasta/vite.config.ts(6,29): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' is not assignable to parameter of type 'UserConfigExport'.
+      Excessive stack depth comparing types '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' and 'UserConfigFnObject'.
+Nova pasta/vite.config.ts(9,14): error TS2321: Excessive stack depth comparing types 'Plugin<any>[]' and 'Plugin<any>[]'.
+pages/admin/AccessCodes.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+pages/admin/Dashboard.tsx(118,148): error TS2322: Type '(value: number) => [string, "Receita"]' is not assignable to type 'Formatter<number, "Receita"> & ((value: number, name: "Receita", item: Payload<number, "Receita">, index: number, payload: Payload<number, "Receita">[]) => ReactNode | [...])'.
+  Type '(value: number) => [string, "Receita"]' is not assignable to type 'Formatter<number, "Receita">'.
+    Types of parameters 'value' and 'value' are incompatible.
+      Type 'number | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+pages/admin/Finance.tsx(3,22): error TS6133: 'CreditCard' is declared but its value is never read.
+pages/admin/Finance.tsx(3,34): error TS6133: 'TrendingUp' is declared but its value is never read.
+pages/admin/Finance.tsx(3,53): error TS6133: 'Settings' is declared but its value is never read.
+pages/admin/Finance.tsx(16,10): error TS6133: 'loading' is declared but its value is never read.
+pages/admin/IPTV.tsx(3,14): error TS6133: 'Upload' is declared but its value is never read.
+pages/admin/IPTV.tsx(3,59): error TS6133: 'CheckCircle' is declared but its value is never read.
+pages/admin/IPTV.tsx(3,72): error TS6133: 'AlertTriangle' is declared but its value is never read.
+pages/admin/P2PSettings.tsx(1,51): error TS6133: 'useMemo' is declared but its value is never read.
+pages/admin/P2PSettings.tsx(6,47): error TS6133: 'RefreshCw' is declared but its value is never read.
+pages/admin/StreamTester.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+pages/admin/VOD.tsx(1,49): error TS6133: 'useEffect' is declared but its value is never read.
+pages/admin/VOD.tsx(3,94): error TS6133: 'Sparkles' is declared but its value is never read.
+pages/admin/VOD.tsx(4,23): error TS6133: 'supabase' is declared but its value is never read.
+pages/admin/VOD.tsx(5,25): error TS6133: 'getImageUrl' is declared but its value is never read.
+pages/admin/VOD.tsx(6,1): error TS6133: 'Media' is declared but its value is never read.
+pages/admin/VOD.tsx(29,38): error TS6133: 'setStats' is declared but its value is never read.
+pages/ChannelGuide.tsx(1,55): error TS6133: 'useCallback' is declared but its value is never read.
+pages/ChannelGuide.tsx(71,10): error TS6133: 'tick' is declared but its value is never read.
+pages/Details.tsx(2,1): error TS6133: 'createPortal' is declared but its value is never read.
+pages/Details.tsx(24,42): error TS6133: 'playNavigateSound' is declared but its value is never read.
+pages/Details.tsx(66,22): error TS6133: 'opacity' is declared but its value is never read.
+pages/Details.tsx(66,38): error TS6133: 'blur' is declared but its value is never read.
+pages/Details.tsx(84,7): error TS6133: 'glassyPurpleAssistir' is declared but its value is never read.
+pages/Details.tsx(181,29): error TS6133: 'prov' is declared but its value is never read.
+pages/LiveTV.tsx(8,10): error TS6133: 'playNavigateSound' is declared but its value is never read.
+pages/LiveTV.tsx(117,10): error TS6133: 'epgTick' is declared but its value is never read.
+pages/livetv/AdultPinModal.tsx(2,16): error TS6133: 'X' is declared but its value is never read.
+pages/livetv/LivePlayerArea.tsx(12,75): error TS6133: 'isMenuOpen' is declared but its value is never read.
+pages/Plans.tsx(17,9): error TS6133: 'setPosition' is declared but its value is never read.
+pages/Player.tsx(2,59): error TS6133: 'useMemo' is declared but its value is never read.
+pages/Player.tsx(5,20): error TS6133: 'X' is declared but its value is never read.
+pages/Player.tsx(5,98): error TS6133: 'Wifi' is declared but its value is never read.
+pages/Player.tsx(5,104): error TS6133: 'WifiOff' is declared but its value is never read.
+pages/Player.tsx(5,124): error TS6133: 'Users' is declared but its value is never read.
+pages/Player.tsx(59,10): error TS6133: 'showNextEpisode' is declared but its value is never read.
+pages/Player.tsx(60,10): error TS6133: 'nextEpisodeCountdown' is declared but its value is never read.
+pages/Player.tsx(62,10): error TS6133: 'volume' is declared but its value is never read.
+pages/Player.tsx(73,10): error TS6133: 'isStreamBuffering' is declared but its value is never read.
+pages/Player.tsx(73,29): error TS6133: 'setIsStreamBuffering' is declared but its value is never read.
+pages/Player.tsx(88,9): error TS6133: 'preloadTriggeredRef' is declared but its value is never read.
+pages/Player.tsx(588,9): error TS6133: 'isMP4' is declared but its value is never read.
+pages/Settings.tsx(66,10): error TS6133: 'subscription' is declared but its value is never read.
+pages/Settings.tsx(67,10): error TS6133: 'paymentMethods' is declared but its value is never read.
+pages/Settings.tsx(336,39): error TS6133: 'idx' is declared but its value is never read.
+pages/settings/tabs/OverviewTab.tsx(3,24): error TS6133: 'Plan' is declared but its value is never read.
+pages/TeamDetails.tsx(5,29): error TS6133: 'Team' is declared but its value is never read.
+pages/TeamDetails.tsx(20,1): error TS6133: 'playSelectSound' is declared but its value is never read.
+pages/TeamDetails.tsx(334,65): error TS6133: 'idx' is declared but its value is never read.
+pages/WhoIsWatching.tsx(72,9): error TS6133: 'allItems' is declared but its value is never read.
+services/brasileiraoApi.ts(10,7): error TS6133: 'API_AVAILABLE' is declared but its value is never read.
+services/cacheService.ts(70,6): error TS6196: 'CacheEventType' is declared but never used.
+services/epg/epgService.ts(165,49): error TS7016: Could not find a declaration file for module 'xml2js'. 'C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/xml2js/lib/xml2js.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/xml2js` if it exists or add a new declaration (.d.ts) file containing `declare module 'xml2js';`
+services/p2pService.ts(117,11): error TS6133: 'activeContentId' is declared but its value is never read.
+services/p2pService.ts(419,5): error TS6133: 'contentId' is declared but its value is never read.
+services/p2pService.ts(420,5): error TS6133: 'index' is declared but its value is never read.
+services/streamService.ts(4,21): error TS6133: 'whenTrustedAsync' is declared but its value is never read.
+services/supabaseService.ts(3,17): error TS6133: 'UserProfile' is declared but its value is never read.
+services/supabaseService.ts(6,10): error TS6133: 'isTrusted' is declared but its value is never read.
+services/supabaseService.ts(6,34): error TS6133: 'requireTrust' is declared but its value is never read.
+services/supabaseService.ts(26,7): error TS2403: Subsequent variable declarations must have the same type.  Variable '__supabase_client__' must be of type 'SupabaseClient<any, "public", "public", any, any> | undefined', but here has type 'SupabaseClient<any, "public", "public", any, any> | undefined'.
+services/supabaseService.ts(764,9): error TS6133: 'totalDeleted' is declared but its value is never read.
+services/tmdbSync.ts(10,24): error TS6133: 'tmdb' is declared but its value is never read.
+services/tmdbSync.ts(10,30): error TS6133: 'getMediaDetailsByID' is declared but its value is never read.
+utils/channelLogoDebug.ts(22,11): error TS6133: 'response' is declared but its value is never read.
+utils/deviceSecurity.ts(7,1): error TS6133: 'logger' is declared but its value is never read.
+utils/deviceSecurity.ts(78,9): error TS6133: 'hardwareChecks' is declared but its value is never read.
+utils/deviceSecurity.ts(137,9): error TS6133: 'criticalFunctions' is declared but its value is never read.
+utils/deviceSecurity.ts(218,41): error TS6133: 'intervalMs' is declared but its value is never read.
+utils/securityGate.ts(55,5): error TS6133: 'derivedToken' is declared but its value is never read.
+utils/securityGate.ts(79,10): error TS6133: 'deriveToken' is declared but its value is never read.
+utils/securityGate.ts(110,44): error TS6133: 'value' is declared but its value is never read.
+utils/securityGate.ts(200,30): error TS6133: 'operation' is declared but its value is never read.
+utils/securityLogger.ts(6,1): error TS6133: 'supabase' is declared but its value is never read.
+utils/securityLogger.ts(7,1): error TS6133: 'getDeviceFingerprint' is declared but its value is never read.
+utils/securityLogger.ts(34,16): error TS6133: 'getUserIP' is declared but its value is never read.

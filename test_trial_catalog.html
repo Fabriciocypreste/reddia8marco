@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teste Trial Catalog</title>
+</head>
+<body>
+    <h1>Teste de Sessão Trial</h1>
+    <div id="status"></div>
+    <button onclick="createTrialSession()">Criar Sessão Trial</button>
+    <button onclick="checkSession()">Verificar Sessão</button>
+    <button onclick="clearSession()">Limpar Sessão</button>
+    
+    <script>
+        function createTrialSession() {
+            const code = 'TEST' + Math.random().toString(36).substring(7).toUpperCase();
+            const expires = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString();
+            
+            localStorage.setItem('redx_trial_code', code);
+            localStorage.setItem('redx_trial_expires', expires);
+            
+            document.getElementById('status').innerHTML = `
+                <p>✅ Sessão trial criada!</p>
+                <p>Código: ${code}</p>
+                <p>Expira: ${new Date(expires).toLocaleString('pt-BR')}</p>
+            `;
+        }
+        
+        function checkSession() {
+            const code = localStorage.getItem('redx_trial_code');
+            const expires = localStorage.getItem('redx_trial_expires');
+            
+            if (!code || !expires) {
+                document.getElementById('status').innerHTML = '<p>❌ Nenhuma sessão trial encontrada</p>';
+                return;
+            }
+            
+            const expiresDate = new Date(expires);
+            const isExpired = expiresDate < new Date();
+            
+            document.getElementById('status').innerHTML = `
+                <p>${isExpired ? '❌' : '✅'} Sessão trial ${isExpired ? 'EXPIRADA' : 'ATIVA'}</p>
+                <p>Código: ${code}</p>
+                <p>Expira: ${expiresDate.toLocaleString('pt-BR')}</p>
+                <p>Ainda válida: ${!isExpired}</p>
+            `;
+        }
+        
+        function clearSession() {
+            localStorage.removeItem('redx_trial_code');
+            localStorage.removeItem('redx_trial_expires');
+            document.getElementById('status').innerHTML = '<p>🗑️ Sessão trial removida</p>';
+        }
+        
+        // Check on load
+        checkSession();
+    </script>
+</body>
+</html>

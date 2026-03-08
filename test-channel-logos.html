@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Logos dos Canais</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0B0B0F;
+            color: white;
+            padding: 20px;
+        }
+        .channel {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 10px;
+            margin: 10px 0;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+        }
+        .logo-container {
+            width: 60px;
+            height: 60px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .logo-container img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+        .fallback {
+            color: rgba(255,255,255,0.3);
+            font-size: 12px;
+        }
+        .info {
+            flex: 1;
+        }
+        .name {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .url {
+            font-size: 11px;
+            color: rgba(255,255,255,0.5);
+            word-break: break-all;
+        }
+        .status {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .status.ok {
+            background: #10b981;
+        }
+        .status.error {
+            background: #ef4444;
+        }
+        .summary {
+            background: rgba(109,40,217,0.2);
+            border: 1px solid rgba(196,164,255,0.3);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        .summary h2 {
+            margin-top: 0;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .stat {
+            background: rgba(0,0,0,0.3);
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .stat-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+        .stat-label {
+            font-size: 12px;
+            color: rgba(255,255,255,0.6);
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔍 Teste de Logos dos Canais</h1>
+    
+    <div class="summary">
+        <h2>📊 Resumo</h2>
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-value" id="total-channels">-</div>
+                <div class="stat-label">Total de Canais</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="with-logo">-</div>
+                <div class="stat-label">Com Logo (URL)</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="loaded-ok">-</div>
+                <div class="stat-label">Logos Carregadas ✅</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="loaded-error">-</div>
+                <div class="stat-label">Logos com Erro ❌</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="channels-list"></div>
+
+    <script type="module">
+        import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+        // Buscar credenciais do localStorage (mesmas usadas pelo app)
+        const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL || localStorage.getItem('supabase_url');
+        const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY || localStorage.getItem('supabase_anon_key');
+
+        if (!SUPABASE_URL || !SUPABASE_ANON_KEY) {
+            document.getElementById('channels-list').innerHTML = `
+                <div style="color: #ef4444; padding: 20px; background: rgba(239,68,68,0.1); border-radius: 8px;">
+                    <strong>❌ Erro de Configuração:</strong><br>
+                    Credenciais do Supabase não encontradas. Configure as variáveis de ambiente VITE_SUPABASE_URL e VITE_SUPABASE_ANON_KEY.
+                </div>
+            `;
+            throw new Error('Credenciais não configuradas');
+        }
+
+        const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        let totalChannels = 0;
+        let withLogo = 0;
+        let loadedOk = 0;
+        let loadedError = 0;
+
+        async function testChannels() {
+            try {
+                const { data, error } = await supabase
+                    .from('channels')
+                    .select('*')
+                    .limit(50); // Testar primeiros 50 canais
+
+                if (error) {
+                    document.getElementById('channels-list').innerHTML = `
+                        <div style="color: #ef4444; padding: 20px; background: rgba(239,68,68,0.1); border-radius: 8px;">
+                            <strong>❌ Erro ao carregar canais:</strong><br>
+                            ${error.message}
+                        </div>
+                    `;
+                    return;
+                }
+
+                totalChannels = data.length;
+                withLogo = data.filter(c => c.logo || c.logo_url).length;
+
+                document.getElementById('total-channels').textContent = totalChannels;
+                document.getElementById('with-logo').textContent = withLogo;
+
+                const channelsList = document.getElementById('channels-list');
+                channelsList.innerHTML = '';
+
+                for (const channel of data) {
+                    const logoUrl = channel.logo || channel.logo_url || '';
+                    const div = document.createElement('div');
+                    div.className = 'channel';
+                    
+                    const logoContainer = document.createElement('div');
+                    logoContainer.className = 'logo-container';
+                    
+                    if (logoUrl) {
+                        const img = document.createElement('img');
+                        img.src = logoUrl;
+                        img.alt = channel.name;
+                        
+                        img.onload = () => {
+                            loadedOk++;
+                            document.getElementById('loaded-ok').textContent = loadedOk;
+                            const status = div.querySelector('.status');
+                            status.textContent = '✅ OK';
+                            status.className = 'status ok';
+                        };
+                        
+                        img.onerror = () => {
+                            loadedError++;
+                            document.getElementById('loaded-error').textContent = loadedError;
+                            const status = div.querySelector('.status');
+                            status.textContent = '❌ ERRO';
+                            status.className = 'status error';
+                            logoContainer.innerHTML = '<span class="fallback">📺</span>';
+                        };
+                        
+                        logoContainer.appendChild(img);
+                    } else {
+                        logoContainer.innerHTML = '<span class="fallback">📺 Sem URL</span>';
+                    }
+                    
+                    div.innerHTML = `
+                        ${logoContainer.outerHTML}
+                        <div class="info">
+                            <div class="name">${channel.name || 'Sem nome'}</div>
+                            <div class="url">${logoUrl || 'Sem URL de logo'}</div>
+                        </div>
+                        <span class="status">⏳ Carregando...</span>
+                    `;
+                    
+                    channelsList.appendChild(div);
+                }
+
+                document.getElementById('loaded-ok').textContent = '0';
+                document.getElementById('loaded-error').textContent = '0';
+
+            } catch (err) {
+                document.getElementById('channels-list').innerHTML = `
+                    <div style="color: #ef4444; padding: 20px; background: rgba(239,68,68,0.1); border-radius: 8px;">
+                        <strong>❌ Erro:</strong><br>
+                        ${err.message}
+                    </div>
+                `;
+            }
+        }
+
+        testChannels();
+    </script>
+</body>
+</html>

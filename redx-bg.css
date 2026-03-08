@@ -1,0 +1,65 @@
+/**
+ * REDX Premium Background — Login Card Gradient
+ * Paleta baseada no card de login: #0B0514, #1e0a3c, #581c87
+ *
+ * REGRAS CRÍTICAS (TV Box safe):
+ * - Apenas linear-gradient + radial-gradient (máx 2 radiais + 1 linear)
+ * - Sem backdrop-filter, blur, animação infinita, imagens grandes ou vídeo
+ */
+
+:root {
+  --redx-bg-darkest: #0B0514;
+  --redx-bg-dark: #1e0a3c;
+  --redx-bg-mid: #3b1278;
+  --redx-bg-accent: #581c87;
+  --redx-bg-glow: #7c3aed;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   .redx-background — PRD-compliant, TV Box safe
+   Centro escuro | Laterais com glow roxo | Cantos inferiores levemente iluminados
+   ═══════════════════════════════════════════════════════════════════════════ */
+.redx-background {
+  position: fixed;
+  /* Mudar para fixed para cobrir toda a viewport durante scroll */
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 60% 40%, rgba(247, 37, 133, 0.25), transparent 40%),
+    linear-gradient(135deg,
+      #0f051d,
+      #1a0833,
+      #2d0b4f,
+      #3a0ca3,
+      #0f051d);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   .redx-bg — legado (mantido para compatibilidade)
+   ═══════════════════════════════════════════════════════════════════════════ */
+.redx-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 50%, var(--redx-bg-darkest) 0%, transparent 70%),
+    radial-gradient(ellipse 100% 80% at 20% 20%, rgba(88, 28, 135, 0.45) 0%, transparent 50%),
+    radial-gradient(ellipse 100% 80% at 80% 80%, rgba(30, 10, 60, 0.65) 0%, transparent 50%),
+    radial-gradient(ellipse 120% 100% at 0% 50%, rgba(88, 28, 135, 0.2) 0%, transparent 45%),
+    radial-gradient(ellipse 120% 100% at 100% 50%, rgba(88, 28, 135, 0.2) 0%, transparent 45%),
+    linear-gradient(135deg, var(--redx-bg-darkest) 0%, var(--redx-bg-dark) 25%, var(--redx-bg-mid) 55%, var(--redx-bg-dark) 85%, var(--redx-bg-darkest) 100%);
+  pointer-events: none;
+}
+
+.redx-bg.redx-bg--glow::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 50% 40% at 50% 40%, rgba(88, 28, 135, 0.3) 0%, transparent 60%);
+  pointer-events: none;
+}

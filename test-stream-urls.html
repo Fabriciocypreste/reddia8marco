@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de URLs de Canais</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0B0B0F;
+            color: white;
+            padding: 20px;
+        }
+        .channel {
+            margin: 20px 0;
+            padding: 15px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .channel-name {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #a78bfa;
+        }
+        .url {
+            font-size: 12px;
+            color: rgba(255,255,255,0.6);
+            word-break: break-all;
+            margin-bottom: 10px;
+        }
+        video {
+            width: 100%;
+            max-width: 640px;
+            height: 360px;
+            background: black;
+            border-radius: 8px;
+        }
+        .status {
+            margin-top: 10px;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            display: inline-block;
+        }
+        .status.loading {
+            background: #fbbf24;
+            color: black;
+        }
+        .status.ok {
+            background: #10b981;
+        }
+        .status.error {
+            background: #ef4444;
+        }
+        button {
+            background: #a78bfa;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Teste de URLs de Streams</h1>
+    <p>Clique em "Carregar Canais" para buscar 10 canais do Supabase e testar as URLs</p>
+    
+    <button onclick="loadChannels()">Carregar Canais do Supabase</button>
+    
+    <div id="channels-container"></div>
+
+    <script type="module">
+        import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+        // Credenciais do Supabase (mesmas do projeto)
+        const SUPABASE_URL = 'https://ugjnylhmjkyagnyxvenk.supabase.co';
+        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVnam55bGhtamt5YWdueXh2ZW5rIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA4MzQ3NzQsImV4cCI6MjA4NjQxMDc3NH0.mdOKBeWqROvllIugrvf4YxrHxq2_zP8M4jg6ovndimc';
+
+        const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        window.loadChannels = async function() {
+            const container = document.getElementById('channels-container');
+            container.innerHTML = '<p>Carregando canais...</p>';
+
+            try {
+                const { data, error } = await supabase
+                    .from('channels')
+                    .select('*')
+                    .limit(10);
+
+                if (error) {
+                    container.innerHTML = `<p style="color: #ef4444;">Erro: ${error.message}</p>`;
+                    return;
+                }
+
+                container.innerHTML = '';
+
+                data.forEach((channel, index) => {
+                    const streamUrl = channel.stream_url || channel.url || channel.link || '';
+                    const logoUrl = channel.logo || channel.logo_url || '';
+                    
+                    const div = document.createElement('div');
+                    div.className = 'channel';
+                    div.innerHTML = `
+                        <div class="channel-name">${index + 1}. ${channel.name}</div>
+                        <div class="url"><strong>Stream:</strong> ${streamUrl}</div>
+                        <div class="url"><strong>Logo:</strong> ${logoUrl || 'Sem logo'}</div>
+                        <video id="video-${index}" controls></video>
+                        <div class="status loading" id="status-${index}">⏳ Aguardando...</div>
+                        <br>
+                        <button onclick="testStream(${index}, '${streamUrl}')">▶️ Testar Stream</button>
+                        <button onclick="copyUrl('${streamUrl}')">📋 Copiar URL</button>
+                    `;
+                    container.appendChild(div);
+                });
+
+            } catch (err) {
+                container.innerHTML = `<p style="color: #ef4444;">Erro: ${err.message}</p>`;
+            }
+        };
+
+        window.testStream = function(index, url) {
+            const video = document.getElementById(`video-${index}`);
+            const status = document.getElementById(`status-${index}`);
+            
+            status.className = 'status loading';
+            status.textContent = '⏳ Carregando...';
+            
+            video.src = url;
+            
+            video.onloadedmetadata = () => {
+                status.className = 'status ok';
+                status.textContent = '✅ Stream OK - Carregou';
+                video.play().catch(e => {
+                    status.className = 'status error';
+                    status.textContent = '❌ Erro ao reproduzir: ' + e.message;
+                });
+            };
+            
+            video.onerror = (e) => {
+                status.className = 'status error';
+                const errorCode = video.error ? video.error.code : 'desconhecido';
+                const errorMsg = video.error ? video.error.message : 'Erro desconhecido';
+                status.textContent = `❌ Erro ${errorCode}: ${errorMsg}`;
+                
+                // Testar se é erro 503
+                fetch(url, { method: 'HEAD', mode: 'no-cors' })
+                    .then(() => {
+                        status.textContent += ' (URL acessível mas vídeo não carrega)';
+                    })
+                    .catch(err => {
+                        status.textContent += ' (Servidor não responde)';
+                    });
+            };
+        };
+
+        window.copyUrl = function(url) {
+            navigator.clipboard.writeText(url).then(() => {
+                alert('URL copiada: ' + url);
+            });
+        };
+    </script>
+</body>
+</html>

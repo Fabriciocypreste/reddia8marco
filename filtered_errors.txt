@@ -1,0 +1,99 @@
+
+  Overload 1 of 3, '(initialValue: Map<string, string | null>): MutableRefObject<Map<string, string | null>>', gave the following error.
+    Argument of type '() => Map<any, any>' is not assignable to parameter of type 'Map<string, string | null>'.
+  Overload 2 of 3, '(initialValue: Map<string, string | null> | null): RefObject<Map<string, string | null>>', gave the following error.
+    Argument of type '() => Map<any, any>' is not assignable to parameter of type 'Map<string, string | null>'.
+  Overload 1 of 3, '(initialValue: Map<string, string | null>): MutableRefObject<Map<string, string | null>>', gave the following error.
+    Argument of type '() => Map<any, any>' is not assignable to parameter of type 'Map<string, string | null>'.
+  Overload 2 of 3, '(initialValue: Map<string, string | null> | null): RefObject<Map<string, string | null>>', gave the following error.
+    Argument of type '() => Map<any, any>' is not assignable to parameter of type 'Map<string, string | null>'.
+  Type 'undefined' is not assignable to type 'number'.
+  Type '(value: number) => [string, "Receita"]' is not assignable to type 'Formatter<number, "Receita">'.
+    Types of parameters 'value' and 'value' are incompatible.
+      Type 'number | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+  Type 'null' is not assignable to type 'string | number | readonly string[] | undefined'.
+  Type 'any[]' is not assignable to type 'void'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+  No index signature with a parameter of type 'string' was found on type 'Number'.
+  No index signature with a parameter of type 'string' was found on type '{ "=": string; ":": string; }'.
+  Property 'value' does not exist on type '"string"'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+  No index signature with a parameter of type 'string' was found on type '{}'.
+  The last overload gave the following error.
+    Type 'Plugin<any>[]' is not assignable to type 'PluginOption'.
+      Type 'Plugin<any>[]' is not assignable to type 'PluginOption[]'.
+        Type 'Plugin<any>' is not assignable to type 'PluginOption'.
+            Types of property 'hotUpdate' are incompatible.
+                Type '(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>' is not assignable to type 'ObjectHook<(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>> | undefined'.
+                    The 'this' types of each signature are incompatible.
+                      Type 'HotUpdatePluginContext' is not assignable to type 'HotUpdatePluginContext'. Two different types with this name exist, but they are unrelated.
+                        The types of 'environment.pluginContainer.environment' are incompatible between these types.
+                            Type 'DevEnvironment' is not assignable to type 'Environment'.
+                              Excessive stack depth comparing types 'Plugin<any>[]' and 'PluginOption'.
+  The last overload gave the following error.
+    Type 'Plugin<any>[]' is not assignable to type 'PluginOption'.
+      Type 'Plugin<any>[]' is not assignable to type 'PluginOption[]'.
+        Type 'Plugin<any>' is not assignable to type 'PluginOption'.
+            Types of property 'hotUpdate' are incompatible.
+                Type '(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>' is not assignable to type 'ObjectHook<(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>> | undefined'.
+                    The 'this' types of each signature are incompatible.
+                      Type 'HotUpdatePluginContext' is not assignable to type 'HotUpdatePluginContext'. Two different types with this name exist, but they are unrelated.
+                        The types of 'environment.pluginContainer.environment' are incompatible between these types.
+                            Type 'DevEnvironment' is not assignable to type 'Environment'.
+                              Excessive stack depth comparing types 'Plugin<any>[]' and 'PluginOption'.
+components/Futebol/index.ts(1,10): error TS2305: Module '"./Hero"' has no exported member 'default'.
+components/player/PlayerOverlays.tsx(15,15): error TS2322: Type 'RefObject<HTMLButtonElement | null>' is not assignable to type 'LegacyRef<HTMLButtonElement> | undefined'.
+  Type 'RefObject<HTMLButtonElement | null>' is not assignable to type 'RefObject<HTMLButtonElement>'.
+    Type 'HTMLButtonElement | null' is not assignable to type 'HTMLButtonElement'.
+      Type 'null' is not assignable to type 'HTMLButtonElement'.
+components/TrailerBanner.tsx(28,51): error TS2345: Argument of type 'number | undefined' is not assignable to parameter of type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+execute_sql_direct.ts(32,5): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(input: string | URL | Request, init?: RequestInit | undefined): Promise<Response>', gave the following error.
+    Type '{ 'Content-Type': string; apikey: string | undefined; Authorization: string; }' is not assignable to type 'HeadersInit | undefined'.
+      Type '{ 'Content-Type': string; apikey: string | undefined; Authorization: string; }' is not assignable to type 'undefined'.
+  Overload 2 of 2, '(input: URL | RequestInfo, init?: RequestInit | undefined): Promise<Response>', gave the following error.
+    Type '{ 'Content-Type': string; apikey: string | undefined; Authorization: string; }' is not assignable to type 'HeadersInit | undefined'.
+      Type '{ 'Content-Type': string; apikey: string | undefined; Authorization: string; }' is not assignable to type 'undefined'.
+features/futebol/services/broadcastMatcher.ts(189,21): error TS2339: Property 'channel' does not exist on type 'never'.
+features/futebol/services/broadcastMatcher.ts(190,19): error TS2339: Property 'programme' does not exist on type 'never'.
+features/futebol/services/broadcastMatcher.ts(191,18): error TS2339: Property 'programme' does not exist on type 'never'.
+features/futebol/services/broadcastMatcher.ts(192,19): error TS2339: Property 'programme' does not exist on type 'never'.
+features/futebol/services/futebolService.ts(444,28): error TS2345: Argument of type 'string | null' is not assignable to parameter of type 'string'.
+  Type 'null' is not assignable to type 'string'.
+features/futebol/services/futebolService.ts(448,26): error TS2345: Argument of type 'string | null' is not assignable to parameter of type 'string'.
+  Type 'null' is not assignable to type 'string'.
+  Try `npm i --save-dev @types/xml2js` if it exists or add a new declaration (.d.ts) file containing `declare module 'xml2js';`
+  The last overload gave the following error.
+    Argument of type '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' is not assignable to parameter of type 'UserConfigExport'.
+      Type '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' is not assignable to type 'UserConfigFnObject'.
+        Call signature return types '{ plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' and 'UserConfig' are incompatible.
+          The types of 'plugins' are incompatible between these types.
+            Type '(Plugin<any>[] | Plugin<any>[])[]' is not assignable to type 'PluginOption[]'.
+              Type 'Plugin<any>[] | Plugin<any>[]' is not assignable to type 'PluginOption'.
+                Type 'Plugin<any>[]' is not assignable to type 'PluginOption'.
+                  Type 'Plugin<any>[]' is not assignable to type 'PluginOption[]'.
+                    Type 'Plugin<any>' is not assignable to type 'PluginOption'.
+                        Types of property 'hotUpdate' are incompatible.
+                            Type '(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>' is not assignable to type 'ObjectHook<(this: HotUpdatePluginContext, options: HotUpdateOptions) => void | EnvironmentModuleNode[] | Promise<void | EnvironmentModuleNode[]>> | undefined'.
+                                The 'this' types of each signature are incompatible.
+                                  Type 'HotUpdatePluginContext' is not assignable to type 'HotUpdatePluginContext'. Two different types with this name exist, but they are unrelated.
+                                    The types of 'environment.pluginContainer.environment' are incompatible between these types.
+                                        Type 'DevEnvironment' is not assignable to type 'Environment'.
+  The last overload gave the following error.
+    Argument of type '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' is not assignable to parameter of type 'UserConfigExport'.
+      Excessive stack depth comparing types '({ mode }: ConfigEnv) => { plugins: (Plugin<any>[] | Plugin<any>[])[]; define: { 'process.env.GEMINI_API_KEY': string; }; resolve: { alias: { '@': string; }; }; server: { hmr: boolean; }; }' and 'UserConfigFnObject'.
+pages/admin/Dashboard.tsx(118,148): error TS2322: Type '(value: number) => [string, "Receita"]' is not assignable to type 'Formatter<number, "Receita"> & ((value: number, name: "Receita", item: Payload<number, "Receita">, index: number, payload: Payload<number, "Receita">[]) => ReactNode | [...])'.
+  Type '(value: number) => [string, "Receita"]' is not assignable to type 'Formatter<number, "Receita">'.
+    Types of parameters 'value' and 'value' are incompatible.
+      Type 'number | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+services/epg/epgService.ts(165,49): error TS7016: Could not find a declaration file for module 'xml2js'. 'C:/Users/Fabricio/Downloads/devin-main/devin-main/src_clean/node_modules/xml2js/lib/xml2js.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/xml2js` if it exists or add a new declaration (.d.ts) file containing `declare module 'xml2js';`
+services/supabaseService.ts(26,7): error TS2403: Subsequent variable declarations must have the same type.  Variable '__supabase_client__' must be of type 'SupabaseClient<any, "public", "public", any, any> | undefined', but here has type 'SupabaseClient<any, "public", "public", any, any> | undefined'.
+

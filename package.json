@@ -1,0 +1,47 @@
+{
+  "name": "redflix-streaming",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate:launcher": "node scripts/generate_launcher_icons.mjs",
+    "build:android": "vite build && npx cap sync android",
+    "build:apk": "npm run generate:launcher && vite build && npx cap sync android && cd android && .\\gradlew.bat assembleRelease && copy app\\build\\outputs\\apk\\release\\app-release.apk ..\\redflix.apk",
+    "build:apk:debug": "npm run generate:launcher && vite build && npx cap sync android && cd android && .\\gradlew.bat assembleDebug && copy app\\build\\outputs\\apk\\debug\\app-debug.apk ..\\redflix.apk",
+    "create:keystore": "scripts\\create_keystore.bat"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.1.0",
+    "@capacitor/app": "^8.0.1",
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0",
+    "@emotion/is-prop-valid": "^1.4.0",
+    "@supabase/supabase-js": "^2.95.3",
+    "framer-motion": "^12.34.0",
+    "lucide-react": "^0.563.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "react-window": "^2.2.7",
+    "recharts": "^3.7.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/node": "^22.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.24",
+    "pg": "^8.19.0",
+    "prettier": "3.8.1",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^4.1.18",
+    "terser": "^5.46.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Redflix Spatial Streaming",
+  "description": "A glassmorphism spatial streaming interface with live channels and featured player.",
+  "requestFramePermissions": []
+}
